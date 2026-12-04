@@ -31,7 +31,7 @@ An end-to-end data analysis project evaluating sales performance, profitability,
 [![Product and Customer Insights Dashboard](page3-product-customer-insights.png)](https://github.com/winstonnkwo/Retail-Sales-Data-Analysis/blob/main/Retail_Sales_PowerBI_Dashboard.png/page3-product-customer-insights.png)
 
 ## Strategic Recommendations
-1. **Cap Excessive Discounts:** Enforce approval thresholds for discounts above **20%** in the Furniture category and EMEA market to protect profit margins.
+1. **Reduce Excessive Discounts:** Enforce approval thresholds for discounts above **20%** in the Furniture category and EMEA market to protect profit margins.
 2. **Optimize Express Shipping:** Introduce minimum order thresholds for First Class and Same Day deliveries so fulfillment fees do not erode net profit.
 3. **Scale Top Performers:** Prioritize inventory and marketing for high-margin Technology products across APAC and EU.
 
