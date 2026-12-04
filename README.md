@@ -19,6 +19,17 @@ An end-to-end data analysis project evaluating sales performance, profitability,
 * **Category Profitability:** **Technology** drives the highest profit (**$663.1K**, **13.99%** margin), while **Furniture** lags at a **6.95%** margin due to steep discounting (**16.81%** average discount) and loss-making sub-categories like **Tables**.
 * **Shipping & Logistics:** **Standard Class** handles **60.52%** of all orders (**15,100** orders) and is the only shipping tier where net profit exceeds total shipping costs.
 
+* ## Power BI Dashboard Preview
+
+### 1. Executive Overview
+![Executive Overview Dashboard](page1-executive-overview.png)
+
+### 2. Sales Analysis
+![Sales Analysis Dashboard](page2-sales-analysis.png)
+
+### 3. Product & Customer Insights
+![Product and Customer Insights Dashboard](page3-product-customer-insights.png)
+
 ## Strategic Recommendations
 1. **Cap Excessive Discounts:** Enforce approval thresholds for discounts above **20%** in the Furniture category and EMEA market to protect profit margins.
 2. **Optimize Express Shipping:** Introduce minimum order thresholds for First Class and Same Day deliveries so fulfillment fees do not erode net profit.
