@@ -22,13 +22,13 @@ An end-to-end data analysis project evaluating sales performance, profitability,
 ## Power BI Dashboard Preview
 
 ### 1. Executive Overview
-![Executive Overview Dashboard](page1-executive-overview.png)
+[![Executive Overview Dashboard](page1-executive-overview.png)](https://github.com/winstonnkwo/Retail-Sales-Data-Analysis/blob/main/Retail_Sales_PowerBI_Dashboard.png/page1-executive-overview.png)
 
 ### 2. Sales Analysis
-![Sales Analysis Dashboard](page2-sales-analysis.png)
+[![Sales Analysis Dashboard](page2-sales-analysis.png)](https://github.com/winstonnkwo/Retail-Sales-Data-Analysis/blob/main/Retail_Sales_PowerBI_Dashboard.png/page2-sales-analysis.png)
 
 ### 3. Product & Customer Insights
-![Product and Customer Insights Dashboard](page3-product-customer-insights.png)
+[![Product and Customer Insights Dashboard](page3-product-customer-insights.png)](https://github.com/winstonnkwo/Retail-Sales-Data-Analysis/blob/main/Retail_Sales_PowerBI_Dashboard.png/page3-product-customer-insights.png)
 
 ## Strategic Recommendations
 1. **Cap Excessive Discounts:** Enforce approval thresholds for discounts above **20%** in the Furniture category and EMEA market to protect profit margins.
